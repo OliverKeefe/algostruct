@@ -1,0 +1,6 @@
+#ifndef ALGOSTRUCT_LIBRARY_H
+#define ALGOSTRUCT_LIBRARY_H
+
+void hello();
+
+#endif //ALGOSTRUCT_LIBRARY_H
